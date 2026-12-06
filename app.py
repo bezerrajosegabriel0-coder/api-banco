@@ -17,4 +17,8 @@ def visitas():
         total = conn.execute("SELECT COUNT(*) FROM visitas").fetchone()[0]
     return {"visitas": total}
 
+@app.route("/sobre")
+def sobre():
+    return {"aplicacao": "api-banco", "desenvolvedor": "Jose Gabriel"}
+
 app.run(host="0.0.0.0", port=3000)
